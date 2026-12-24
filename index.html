@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ainan Shariff | Web Design Learner</title>
+<meta name="claude:search" content="A one-page student portfolio website for Ainan Shariff with About, Skills, Services, Projects and Contact sections. Clean light design with navy text and orange buttons.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F8FAFC;--heading:#0F172A;--text:#334155;--accent:#F97316;--card:#FFFFFF;--line:#E2E8F0;--ink:#0F172A;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0B1120;--heading:#F8FAFC;--text:#CBD5E1;--card:#131D33;--line:#26334D}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0B1120;--heading:#F8FAFC;--text:#CBD5E1;--card:#131D33;--line:#26334D}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--text);font:400 1.05rem/1.7 Figtree,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;color:var(--heading);line-height:1.15}
+h1{font-size:clamp(2.2rem,6vw,3.6rem);font-weight:800;margin-bottom:20px}
+h2{font-size:1.9rem;margin-bottom:20px}
+h3{font-size:1.15rem;margin-bottom:8px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+.wrap{max-width:960px;margin:auto;padding:0 22px}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;padding-top:14px;padding-bottom:14px}
+nav strong{margin-right:auto;color:var(--heading)}
+a{color:inherit}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:6px}
+section{padding-top:64px;padding-bottom:16px}
+.hero{display:flex;gap:48px;align-items:center;justify-content:space-between;padding-top:80px}
+.photo{flex:none;width:250px;height:250px;border-radius:50%;background:var(--card);border:2px dashed var(--line);box-shadow:14px 14px 0 var(--accent);display:grid;place-content:center;text-align:center}
+.photo b{font:800 4rem "Bricolage Grotesque",sans-serif;color:var(--heading)}
+.btn{display:inline-block;margin-top:28px;background:var(--accent);color:var(--ink);font-weight:600;text-decoration:none;padding:13px 28px;border-radius:10px}
+.btn:hover{filter:brightness(1.08)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+ol{list-style:none;border-left:3px solid var(--line);margin-top:28px}
+li{padding:0 0 22px 22px}
+ul.tags{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+ul.tags li{padding:6px 14px;border:1px solid var(--line);border-radius:8px;color:var(--heading)}
+.soon{border-style:dashed;text-align:center;padding:44px 24px}
+.email{overflow-wrap:anywhere}
+footer{margin-top:64px;padding:24px 22px;text-align:center;border-top:1px solid var(--line)}
+@media (max-width:720px){.hero{flex-direction:column-reverse;align-items:flex-start;padding-top:40px}.photo{width:180px;height:180px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><nav class="wrap"><strong>Ainan Shariff</strong><a href="#about">About</a><a href="#skills">Skills</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a></nav></header>
+<main class="wrap">
+<section class="hero" id="home">
+<div>
+<h1>B.Tech Student | Web Design Learner | Building for the Web</h1>
+<p>I build websites and I’m learning to program in C. I enjoy creating things for the web from scratch and improving my programming skills step by step.</p>
+<a class="btn" href="#contact">Contact Me</a>
+</div>
+<!-- To add your photo, replace this whole div with: <img class="photo" src="photo.jpg" alt="Ainan Shariff" style="object-fit:cover"> -->
+<div class="photo" role="img" aria-label="Profile photo placeholder"><b>AS</b><span>Photo coming soon</span></div>
+</section>
+<section id="about">
+<h2>About me</h2>
+<p>I’m a first-year B.Tech student building a foundation in programming and web development.</p>
+<ol>
+<li><h3>BMS University</h3>B.Tech, first-year student, joined in 2026</li>
+<li><h3>Sri Chaitanya Techno Schools (SCTS)</h3>Grades 6–12</li>
+<li><h3>Concorde International School (CIS)</h3>Grades 1–5</li>
+</ol>
+</section>
+<section id="skills">
+<h2>Skills</h2>
+<div class="grid">
+<div class="card"><h3>I build with</h3><ul class="tags"><li>HTML</li><li>CSS</li></ul></div>
+<div class="card"><h3>I’m learning and exploring</h3><ul class="tags"><li>C programming</li><li>Pointers and structures in C</li><li>Data structures</li><li>JavaScript</li></ul></div>
+</div>
+</section>
+<section id="services">
+<h2>Services</h2>
+<div class="card"><h3>Web design</h3><p>I create clean, responsive web pages with HTML and CSS, and I’m building my experience with each one.</p></div>
+</section>
+<section id="portfolio">
+<h2>Portfolio</h2>
+<div class="card soon"><h3>Projects coming soon</h3><p>My work will appear here as I build it.</p></div>
+</section>
+<section id="contact">
+<h2>Contact</h2>
+<div class="card"><p>Have a question or want to talk about a web page? Email me.</p><p class="email"><a href="mailto:ainanshariff11@gmail.com">ainanshariff11@gmail.com</a></p><a class="btn" href="mailto:ainanshariff11@gmail.com">Send an email</a></div>
+</section>
+</main>
+<footer>Ainan Shariff</footer>
+</body>
+</html>
